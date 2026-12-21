@@ -1,0 +1,6 @@
+D:/VScode/1/3/NexusCore/build/CMakeFiles/nexus_infra.dir
+D:/VScode/1/3/NexusCore/build/CMakeFiles/nexus_services.dir
+D:/VScode/1/3/NexusCore/build/CMakeFiles/nexus_plugins.dir
+D:/VScode/1/3/NexusCore/build/CMakeFiles/nexus_app.dir
+D:/VScode/1/3/NexusCore/build/CMakeFiles/ALL_BUILD.dir
+D:/VScode/1/3/NexusCore/build/CMakeFiles/ZERO_CHECK.dir
