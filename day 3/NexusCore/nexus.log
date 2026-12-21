@@ -1,0 +1,23 @@
+[2026-12-22 05:32:29] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 05:32:29] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-22 05:32:29] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.700000 C)
+[2026-12-22 05:32:29] [INFO] [ThresholdAlertPlugin] Остановка плагина
+[2026-12-22 05:32:34] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 05:32:34] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-22 05:32:34] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.700000 C)
+[2026-12-22 05:32:34] [INFO] [ThresholdAlertPlugin] Остановка плагина
+[2026-12-22 05:43:56] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 05:43:56] [INFO] [MetricsCollectorPlugin] Инициализация сборщика метрик
+[2026-12-22 05:43:56] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-22 05:43:56] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.700000 C)
+[2026-12-22 05:43:56] [INFO] [MetricsCollectorPlugin] Итоги: устройств=1, пакетов=2, t_min=45.2, t_max=84.7
+[2026-12-22 05:43:56] [INFO] [ThresholdAlertPlugin] Остановка плагина
+[2026-12-22 06:14:47] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 06:14:47] [INFO] [MetricsCollectorPlugin] Инициализация сборщика метрик
+[2026-12-22 06:25:30] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 06:25:30] [INFO] [MetricsCollectorPlugin] Инициализация сборщика метрик
+[2026-12-22 06:25:46] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 06:25:46] [INFO] [MetricsCollectorPlugin] Инициализация сборщика метрик
+[2026-12-22 06:25:54] [ERROR] [ControlService] Устройство не найдено: SRV-01
+[2026-12-22 06:25:54] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры
+[2026-12-22 06:25:54] [INFO] [MetricsCollectorPlugin] Инициализация сборщика метрик
